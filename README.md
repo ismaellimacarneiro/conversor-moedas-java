@@ -37,7 +37,6 @@ Digite a moeda de origem: USD
 Digite a moeda de destino: BRL
 Digite o valor a ser convertido: 100
 
-Valor convertido: 560.77 BRL (Valor obtido no dia 15/10/2024)
 
 API Utilizada:
 Este projeto utiliza a ExchangeRate-API para obter as taxas de câmbio. Certifique-se de se inscrever e gerar uma chave de API para uso pessoal.
